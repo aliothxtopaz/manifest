@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+    aliothxtopaz forks
+    Every project that carries aliothxtopaz changes is listed here.
+    Untouched projects still come from AOSPA upstream (see default.xml).
+  -->
+
+  <!-- frameworks -->
+  <remove-project name="AOSPA/android_frameworks_base" />
+  <project path="frameworks/base" name="aliothxtopaz/android_frameworks_base" remote="github" revision="topaz" />
+
+  <!-- packages -->
+  <remove-project name="AOSPA/android_packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="aliothxtopaz/android_packages_apps_Settings" remote="github" revision="topaz" />
+
+  <!-- vendor -->
+  <remove-project name="AOSPA/android_vendor_aospa" />
+  <project path="vendor/aospa" name="aliothxtopaz/android_vendor_aospa" remote="github" revision="topaz">
+    <linkfile src="build.sh" dest="rom-build.sh" />
+  </project>
+
+  <!-- device -->
+  <remove-project name="AOSPA/android_device_xiaomi_alioth" />
+  <project path="device/xiaomi/alioth" name="aliothxtopaz/android_device_xiaomi_alioth" remote="github" revision="topaz" />
+
+</manifest>

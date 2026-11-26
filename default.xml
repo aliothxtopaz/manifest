@@ -23,7 +23,7 @@
 
   <!-- AOSPA -->
   <remote  name="aospa"
-           fetch=".."
+           fetch="https://github.com/AOSPA"
            review="gerrit.aospa.co"
            revision="topaz"/>
 
@@ -50,6 +50,8 @@
 
   <include name="aosp.xml"/>
   <include name="aospa.xml"/>
+  <include name="alioth.xml"/>
+  <include name="forks.xml"/>
   <include name="obsolete.xml"/>
 
 </manifest>
