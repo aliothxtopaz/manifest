@@ -10,15 +10,90 @@
   <remove-project name="AOSPA/android_frameworks_base" />
   <project path="frameworks/base" name="aliothxtopaz/android_frameworks_base" remote="github" revision="topaz" />
 
+  <remove-project name="AOSPA/android_frameworks_av" />
+  <project path="frameworks/av" name="aliothxtopaz/android_frameworks_av" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_frameworks_native" />
+  <project path="frameworks/native" name="aliothxtopaz/android_frameworks_native" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_frameworks_opt_net_wifi" />
+  <project path="frameworks/opt/net/wifi" name="aliothxtopaz/android_frameworks_opt_net_wifi" remote="github" revision="topaz" />
+
   <!-- packages -->
   <remove-project name="AOSPA/android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="aliothxtopaz/android_packages_apps_Settings" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_apps_Launcher3" />
+  <project path="packages/apps/Launcher3" name="aliothxtopaz/android_packages_apps_Launcher3" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_apps_Nfc" />
+  <project path="packages/apps/Nfc" name="aliothxtopaz/android_packages_apps_Nfc" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_modules_Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="aliothxtopaz/android_packages_modules_Bluetooth" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_modules_Connectivity" />
+  <project path="packages/modules/Connectivity" name="aliothxtopaz/android_packages_modules_Connectivity" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_modules_Wifi" />
+  <project path="packages/modules/Wifi" name="aliothxtopaz/android_packages_modules_Wifi" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_providers_MediaProvider" />
+  <project path="packages/providers/MediaProvider" name="aliothxtopaz/android_packages_providers_MediaProvider" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_services_Telecomm" />
+  <project path="packages/services/Telecomm" name="aliothxtopaz/android_packages_services_Telecomm" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_services_Telephony" />
+  <project path="packages/services/Telephony" name="aliothxtopaz/android_packages_services_Telephony" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_packages_apps_GameSpace" />
+  <project path="packages/apps/GameSpace" name="aliothxtopaz/android_packages_apps_GameSpace" remote="github" revision="topaz" />
+
+  <!-- system -->
+  <remove-project name="AOSPA/android_system_core" />
+  <project path="system/core" name="aliothxtopaz/android_system_core" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_bionic" />
+  <project path="bionic" name="aliothxtopaz/android_bionic" remote="github" revision="topaz" />
+
+  <!-- build -->
+  <remove-project name="AOSPA/android_build" />
+  <project path="build/make" name="aliothxtopaz/android_build" remote="github" revision="topaz" />
+
+  <!-- art -->
+  <remove-project name="AOSPA/android_art" />
+  <project path="art" name="aliothxtopaz/android_art" remote="github" revision="topaz" />
+
+  <!-- hardware -->
+  <remove-project name="AOSPA/android_hardware_interfaces" />
+  <project path="hardware/interfaces" name="aliothxtopaz/android_hardware_interfaces" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_device_qcom_common" />
+  <project path="device/qcom/common" name="aliothxtopaz/android_device_qcom_common" remote="github" revision="topaz" />
+
+  <!-- recovery -->
+  <remove-project name="AOSPA/android_bootable_recovery" />
+  <project path="bootable/recovery" name="aliothxtopaz/android_bootable_recovery" remote="github" revision="topaz" />
+
+  <remove-project name="platform/external/mksh" />
+  <project path="external/mksh" name="aliothxtopaz/android_external_mksh" remote="github" revision="topaz" />
 
   <!-- vendor -->
   <remove-project name="AOSPA/android_vendor_aospa" />
   <project path="vendor/aospa" name="aliothxtopaz/android_vendor_aospa" remote="github" revision="topaz">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
+
+  <remove-project name="AOSPA/android_vendor_qcom-opensource_packages_apps_Bluetooth" />
+  <project path="vendor/qcom/opensource/commonsys/packages/apps/Bluetooth"
+           name="aliothxtopaz/android_vendor_qcom-opensource_packages_apps_Bluetooth"
+           remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/android_vendor_qcom_opensource_commonsys_system_bt" />
+  <project path="vendor/qcom/opensource/commonsys/system/bt"
+           name="aliothxtopaz/android_vendor_qcom_opensource_commonsys_system_bt"
+           remote="github" revision="topaz" />
 
   <!-- device -->
   <remove-project name="AOSPA/android_device_xiaomi_alioth" />
@@ -27,8 +102,5 @@
   <!-- external -->
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="aliothxtopaz/android_external_bouncycastle" remote="github" revision="topaz" />
-
-  <!-- apps -->
-  <project path="packages/apps/GameSpace" name="aliothxtopaz/android_packages_apps_GameSpace" remote="github" revision="topaz" />
 
 </manifest>
