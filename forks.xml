@@ -24,4 +24,11 @@
   <remove-project name="AOSPA/android_device_xiaomi_alioth" />
   <project path="device/xiaomi/alioth" name="aliothxtopaz/android_device_xiaomi_alioth" remote="github" revision="topaz" />
 
+  <!-- external -->
+  <remove-project name="platform/external/bouncycastle" />
+  <project path="external/bouncycastle" name="aliothxtopaz/android_external_bouncycastle" remote="github" revision="topaz" />
+
+  <!-- apps -->
+  <project path="packages/apps/GameSpace" name="aliothxtopaz/android_packages_apps_GameSpace" remote="github" revision="topaz" />
+
 </manifest>
