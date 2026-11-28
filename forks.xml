@@ -99,6 +99,18 @@
   <remove-project name="AOSPA/android_device_xiaomi_alioth" />
   <project path="device/xiaomi/alioth" name="aliothxtopaz/android_device_xiaomi_alioth" remote="github" revision="topaz" />
 
+  <!-- kernel -->
+  <remove-project name="AOSPA/android_kernel_xiaomi_sm8250" />
+  <project path="kernel/msm-4.19" name="aliothxtopaz/android_kernel_xiaomi_sm8250" remote="github" revision="topaz" />
+
+  <!-- hardware -->
+  <remove-project name="AOSPA/android_hardware_xiaomi" />
+  <project path="hardware/xiaomi" name="aliothxtopaz/android_hardware_xiaomi" remote="github" revision="topaz" />
+
+  <!-- blobs -->
+  <remove-project name="proprietary_vendor_xiaomi" />
+  <project path="vendor/xiaomi" name="aliothxtopaz/android_vendor_xiaomi" remote="github" revision="topaz" clone-depth="1" />
+
   <!-- external -->
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="aliothxtopaz/android_external_bouncycastle" remote="github" revision="topaz" />
