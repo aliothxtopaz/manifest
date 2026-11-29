@@ -29,6 +29,12 @@
   <remove-project name="AOSPA/android_packages_apps_Nfc" />
   <project path="packages/apps/Nfc" name="aliothxtopaz/android_packages_apps_Nfc" remote="github" revision="topaz" />
 
+  <remove-project name="platform/packages/apps/Dialer" />
+  <project path="packages/apps/Dialer" name="aliothxtopaz/android_packages_apps_Dialer" remote="github" revision="topaz" />
+
+  <remove-project name="platform/packages/apps/ThemePicker" />
+  <project path="packages/apps/ThemePicker" name="aliothxtopaz/android_packages_apps_ThemePicker" remote="github" revision="topaz" />
+
   <remove-project name="AOSPA/android_packages_modules_Bluetooth" />
   <project path="packages/modules/Bluetooth" name="aliothxtopaz/android_packages_modules_Bluetooth" remote="github" revision="topaz" />
 
@@ -112,6 +118,9 @@
   <project path="hardware/qcom/media" name="aliothxtopaz/android_hardware_qcom_media" remote="github" revision="topaz" />
 
   <project path="packages/apps/OmniJaw" name="aliothxtopaz/android_packages_apps_OmniJaw" remote="github" revision="topaz" />
+
+  <remove-project name="AOSPA/vendor_aospa_apps_ParanoidThemePicker" />
+  <project path="vendor/aospa/apps/ParanoidThemePicker" name="aliothxtopaz/android_vendor_aospa_apps_ParanoidThemePicker" remote="github" revision="topaz" />
 
   <!-- blobs -->
   <remove-project name="proprietary_vendor_xiaomi" />
