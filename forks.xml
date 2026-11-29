@@ -107,6 +107,12 @@
   <remove-project name="AOSPA/android_hardware_xiaomi" />
   <project path="hardware/xiaomi" name="aliothxtopaz/android_hardware_xiaomi" remote="github" revision="topaz" />
 
+  <!-- new projects carried by this fork -->
+  <remove-project name="AOSPA/android_hardware_qcom_media" />
+  <project path="hardware/qcom/media" name="aliothxtopaz/android_hardware_qcom_media" remote="github" revision="topaz" />
+
+  <project path="packages/apps/OmniJaw" name="aliothxtopaz/android_packages_apps_OmniJaw" remote="github" revision="topaz" />
+
   <!-- blobs -->
   <remove-project name="proprietary_vendor_xiaomi" />
   <project path="vendor/xiaomi" name="aliothxtopaz/android_vendor_xiaomi" remote="github" revision="topaz" clone-depth="1" />
