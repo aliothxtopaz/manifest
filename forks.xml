@@ -130,4 +130,12 @@
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="aliothxtopaz/android_external_bouncycastle" remote="github" revision="topaz" />
 
+  <!-- build system: RBE points at the buildbuddy client -->
+  <remove-project name="AOSPA/android_build_soong" />
+  <project path="build/soong" name="aliothxtopaz/android_build_soong" remote="github" revision="topaz" />
+
+  <!-- libhwbinder: log instead of aborting on a shrinking threadpool -->
+  <remove-project name="platform/system/libhwbinder" />
+  <project path="system/libhwbinder" name="aliothxtopaz/android_system_libhwbinder" remote="github" revision="topaz" />
+
 </manifest>
