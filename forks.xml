@@ -41,6 +41,17 @@
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="aliothxtopaz/android_external_bouncycastle" remote="github" revision="uvite" />
 
+  <!-- build -->
+  <remove-project name="AOSPA/android_build" />
+  <project path="build/make" name="aliothxtopaz/android_build" remote="github" revision="uvite">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+
   <!-- vendor -->
   <remove-project name="AOSPA/android_vendor_aospa" />
   <project path="vendor/aospa" name="aliothxtopaz/android_vendor_aospa" remote="github" revision="uvite">
