@@ -2,7 +2,6 @@
 <manifest>
 
   <!-- Device -->
-  <remove-project name="device/amlogic/yukawa"/>
   <remove-project name="device/amlogic/yukawa-kernel"/>
   <remove-project name="device/common"/>
   <remove-project name="device/generic/arm64"/>
@@ -31,10 +30,6 @@
   <remove-project name="device/qcom/qssi_32go"/>
   <remove-project name="device/sample"/>
 
-  <!-- Hardware (NXP) -->
-  <remove-project name="platform/hardware/nxp/nfc" />
-  <remove-project name="platform/hardware/nxp/secure_element" />
-
   <!-- Hardware -->
   <remove-project name="platform/hardware/qcom/gps" />
   <remove-project name="platform/hardware/qcom/media" />
@@ -62,12 +57,16 @@
   <remove-project name="kernel/prebuilts/5.4/x86-64"/>
   <remove-project name="kernel/prebuilts/5.15/arm64"/>
   <remove-project name="kernel/prebuilts/5.15/x86-64"/>
+  <remove-project name="kernel/prebuilts/6.1/arm64"/>
+  <remove-project name="kernel/prebuilts/6.1/x86-64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/4.19/arm64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/4.19/x86-64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.4/arm64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.4/x86-64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.15/arm64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.15/x86-64"/>
+  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.1/arm64"/>
+  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.1/x86-64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/mainline/arm64"/>
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64"/>
   <remove-project name="kernel/prebuilts/mainline/arm64"/>
